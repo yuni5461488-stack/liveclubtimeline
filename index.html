@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>라이브클럽 규제 갈등 및 제도 개선 타임라인</title>
+  <style>
+    :root { --bg:#f8f9fb; --card:#fff; --text:#1a1d24; --muted:#5f6673; --line:#d8dde6; --pre:#64748b; --field:#dc2626; --law:#2563eb; --gov:#0f766e; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:40px 20px; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif; line-height:1.6; }
+    .wrap { max-width:900px; margin:0 auto; }
+    header { margin-bottom:28px; border-bottom:2px solid var(--text); padding-bottom:20px; }
+    .kicker { font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--field); margin-bottom:6px; }
+    h1 { margin:0 0 10px; font-size:28px; line-height:1.3; letter-spacing:-.02em; }
+    .subtitle { margin:0; font-size:15px; color:var(--muted); }
+    .filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:30px; }
+    .btn { border:1px solid var(--line); background:#fff; color:var(--text); padding:7px 14px; border-radius:999px; font-size:13px; font-weight:600; cursor:pointer; transition:all .15s ease; }
+    .btn.active { background:var(--text); color:#fff; border-color:var(--text); }
+    .btn[data-cat="pre"].active { background:var(--pre); border-color:var(--pre); }
+    .btn[data-cat="field"].active { background:var(--field); border-color:var(--field); }
+    .btn[data-cat="law"].active { background:var(--law); border-color:var(--law); }
+    .btn[data-cat="gov"].active { background:var(--gov); border-color:var(--gov); }
+    .era-label { display:inline-block; margin:26px 0 14px; padding:4px 12px; background:#e9edf4; color:#2d3442; font-size:12px; font-weight:700; border-radius:6px; }
+    .timeline { position:relative; padding-left:28px; border-left:2px solid var(--line); }
+    .item { position:relative; margin-bottom:18px; background:var(--card); border:1px solid #e6eaf0; border-radius:10px; padding:16px 18px; box-shadow:0 2px 6px rgba(15,23,42,.04); }
+    .item.hidden { display:none; }
+    .item::before { content:""; position:absolute; left:-35px; top:20px; width:12px; height:12px; border-radius:50%; background:#fff; border:3px solid var(--pre); }
+    .item[data-cat="field"]::before { border-color:var(--field); }
+    .item[data-cat="law"]::before { border-color:var(--law); }
+    .item[data-cat="gov"]::before { border-color:var(--gov); }
+    .item.highlight { border-left:4px solid var(--field); background:#fffbfb; }
+    .meta { display:flex; align-items:center; gap:8px; margin-bottom:6px; flex-wrap:wrap; }
+    .date { font-size:13px; font-weight:700; color:var(--text); }
+    .badge { font-size:11px; font-weight:700; padding:2px 8px; border-radius:4px; color:#fff; }
+    .badge.pre { background:var(--pre); } .badge.field { background:var(--field); } .badge.law { background:var(--law); } .badge.gov { background:var(--gov); }
+    .title { margin:0 0 6px; font-size:16px; font-weight:700; line-height:1.4; }
+    .desc { margin:0; font-size:14px; color:var(--muted); }
+    footer { margin-top:32px; padding-top:14px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+    @media (max-width:600px) { body{padding:24px 14px;} h1{font-size:23px;} .subtitle{font-size:14px;} .filters{gap:6px;} .btn{padding:7px 10px;font-size:12px;} .timeline{padding-left:22px;} .item{padding:14px;} .item::before{left:-29px;} .title{font-size:15px;} .desc{font-size:13px;} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">DATA JOURNALISM ARCHIVE · 1999–2026.11</div>
+      <h1>'음식점' 간판 단 라이브클럽, 규제와 현장의 27년</h1>
+      <p class="subtitle">부산 오방가르드 영업정지부터 문체부 '라이브클럽업' 선언과 홍대 마포구 합동점검 갈등까지</p>
+    </header>
+    <div class="filters">
+      <button class="btn active" data-cat="all">전체 보기</button>
+      <button class="btn" data-cat="pre">제도 전사 (1999~2025)</button>
+      <button class="btn" data-cat="field">현장 갈등</button>
+      <button class="btn" data-cat="law">입법·사법 대응</button>
+      <button class="btn" data-cat="gov">정부·지자체</button>
+    </div>
+    <div class="era-label">PART 1. 법적 사각지대의 형성 (1999년 ~ 2025년)</div>
+    <section class="timeline">
+      <article class="item" data-cat="pre"><div class="meta"><span class="date">1999년</span><span class="badge pre">제도 전사</span></div><h2 class="title">식품위생법 시행령 개정, 일반음식점 내 라이브 공연 허용</h2><p class="desc">가수와 연주자가 유흥종사자 범위에서 제외되면서 일반음식점에서도 합법적인 라이브 공연이 가능해짐.</p></article>
+      <article class="item" data-cat="pre"><div class="meta"><span class="date">2015.05 ~ 2016.02</span><span class="badge pre">제도 전사</span></div><h2 class="title">라이브클럽협동조합 설립 및 '객석 춤 금지' 규제 충돌</h2><p class="desc">2015년 5월 홍대 라이브클럽협동조합 설립. 같은 해 8월 식약처가 일반음식점 내 손님 춤을 금지하는 시행규칙(별표 17)을 개정하고 2016년 2월 단속을 시작하자, 마포구는 전국 최초로 객석 춤 허용 조례(2015.12.31 제정, 2016.02.19 시행)를 도입.</p></article>
+      <article class="item" data-cat="pre"><div class="meta"><span class="date">2018년</span><span class="badge pre">제도 전사</span></div><h2 class="title">부산 남구 라이브클럽 '오방가르드' 개관</h2><p class="desc">경성대·부경대 사이에 문을 열며 부산 지역 인디 공연의 거점으로 자리 잡았으나, 일반음식점으로 등록해 운영됨.</p></article>
+      <article class="item" data-cat="pre"><div class="meta"><span class="date">2025.11.10</span><span class="badge pre">제도 전사</span></div><h2 class="title">문체부 문화예술정책자문위원회 출범</h2><p class="desc">박정용 라이브클럽협동조합 이사장이 대중음악 분과 자문위원으로 참여하며 현장 정책 논의 창구 마련.</p></article>
+    </section>
+    <div class="era-label">PART 2. 오방가르드 사태 발발과 입법·헌법소원 (2026년 8월 ~ 10월)</div>
+    <section class="timeline">
+      <article class="item highlight" data-cat="field"><div class="meta"><span class="date">2026.08.19 ~ 08.26</span><span class="badge field">현장 갈등</span></div><h2 class="title">부산 '오방가르드' 2개월 영업정지 처분 및 국회 청원 게시</h2><p class="desc">공연 중 관객이 춤을 췄다는 민원으로 식품위생법 위반 영업정지 2개월(08.26~10.24) 처분 집행. 같은 달 19일 국회 전자청원에 법 개선 청원이 올라옴.</p></article>
+      <article class="item" data-cat="gov"><div class="meta"><span class="date">2026.08.31</span><span class="badge gov">정부·지자체</span></div><h2 class="title">최휘영 문체부 장관 첫 입장: "춤은 죄 아니다"</h2><p class="desc">SNS를 통해 소규모 공연장의 낡은 규제를 개선할 법 개정 및 신규 공연장 업종 신설 필요성을 언급.</p></article>
+      <article class="item" data-cat="law"><div class="meta"><span class="date">2026.09.02</span><span class="badge law">입법·사법</span></div><h2 class="title">관객연대 '대(對)댄스', 식품위생법 시행규칙 헌법소원 청구</h2><p class="desc">일반음식점 등록 라이브클럽에서의 춤 금지 조항이 표현·예술의 자유와 일반적 행동 자유권을 침해한다고 주장.</p></article>
+      <article class="item" data-cat="law"><div class="meta"><span class="date">2026.09.08 ~ 09.11</span><span class="badge law">입법·사법</span></div><h2 class="title">여야 의원 '오방가르드 방지법' 3건 연속 발의</h2><p class="desc">박수영(소규모공연시설)·전은수(소규모음악공연장)·박홍배(식품위생법·공연법 동시 개정) 의원이 춤 허용 및 주류 판매 특례 법안을 잇달아 발의. 박용진 규제합리화위 부위원장은 단속 유예 논의 표명.</p></article>
+      <article class="item" data-cat="law"><div class="meta"><span class="date">2026.09.25</span><span class="badge law">입법·사법</span></div><h2 class="title">국회 국민동의청원 2만 2,784명 동의로 마감</h2><p class="desc">인디 뮤지션과 음악 팬덤의 연대 속에 소규모 라이브클럽 공연 활동 보장 청원이 2만 명 이상 동의를 기록하며 마무리됨.</p></article>
+      <article class="item" data-cat="field"><div class="meta"><span class="date">2026.10.26 (보도)</span><span class="badge field">현장 갈등</span></div><h2 class="title">오방가르드 재개관… 여전히 남은 '전석 착석제' 한계</h2><p class="desc">2개월 영업정지 종료 후 문을 다시 열었으나, 관객 춤 금지 규정이 바뀌지 않아 전석 착석제로 공연 운영.</p></article>
+    </section>
+    <div class="era-label">PART 3. 중앙정부 법제화 선언 vs 홍대 현장의 엇박자 (2026년 11월)</div>
+    <section class="timeline">
+      <article class="item" data-cat="gov"><div class="meta"><span class="date">2026.11.02</span><span class="badge gov">정부·지자체</span></div><h2 class="title">국무조정실 규제합리화 현장간담회 개최</h2><p class="desc">마포구청에서 열린 간담회에서 '춤의 법적 정의 불명확·업태 미수용·조례 위임의 한계' 등 3대 쟁점을 정리.</p></article>
+      <article class="item" data-cat="law"><div class="meta"><span class="date">2026.11.03</span><span class="badge law">입법·사법</span></div><h2 class="title">강명구 의원, '공연제공음식점업' 신설(라이브클럽법) 발의</h2><p class="desc">식품접객업 내에 라이브클럽 특성을 반영한 별도 업종을 두어 관객의 춤과 노래를 허용하는 식품위생법 개정안 접수.</p></article>
+      <article class="item highlight" data-cat="field"><div class="meta"><span class="date">2026.11.13</span><span class="badge field">현장 갈등</span></div><h2 class="title">홍대 '라이브클럽데이 익스텐디드' 당일 마포구청 일제 점검</h2><p class="desc">반복 민원을 이유로 구청 위생·소방·건축·문화예술 부서가 합동 점검에 나서며 '프리버드' 등 일부 공연장이 스탠딩 공연을 좌석제로 변경.</p></article>
+      <article class="item" data-cat="gov"><div class="meta"><span class="date">2026.11.19 ~ 11.20</span><span class="badge gov">정부·지자체</span></div><h2 class="title">최휘영 장관 오방가르드 방문 및 '라이브클럽업' 승격 공식화</h2><p class="desc">음악산업법 개정으로 '라이브클럽업' 법적 지위를 부여하고, 식품위생법령 특례로 춤을 허용하겠다고 발표(법 개정 전 지자체 협의 약속).</p></article>
+      <article class="item highlight" data-cat="field"><div class="meta"><span class="date">2026.11.23 ~ 11.25</span><span class="badge field">현장 갈등</span></div><h2 class="title">홍대 라이브클럽협동조합 공동 입장문 및 마포구청장 면담 요구</h2><p class="desc">23일 협동조합·주요 클럽들이 AI 활용 의심 반복 민원과 다부처 점검 시정을 요구하며 유동균 마포구청장 면담 요청. 24일 구청 서면 접수, 25일 해명자료로 검토 입장 표명.</p></article>
+    </section>
+    <footer>출처: 문화체육관광부·국무조정실 보도자료, 국회 의안정보, 마포구·마포구의회 자료, 연합뉴스·한겨레·뉴시스·이슈온·오마이뉴스 등 보도 종합</footer>
+  </div>
+  <script>
+    const buttons = document.querySelectorAll('.btn');
+    const items = document.querySelectorAll('.item');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        items.forEach(item => {
+          if (cat === 'all' || item.dataset.cat === cat) item.classList.remove('hidden');
+          else item.classList.add('hidden');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
